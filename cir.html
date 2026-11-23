@@ -13,7 +13,7 @@
       }
     } catch {}
   </script>
-  <link rel="stylesheet" href="cir_assets/styles.css?v=59">
+  <link rel="stylesheet" href="cir_assets/styles.css?v=81">
   <script src="cir_assets/proposal.js?v=12" defer></script>
   <script src="cir_assets/theme.js?v=3" defer></script>
 </head>
@@ -164,7 +164,7 @@
         <div class="case-map-notes">
           <section class="row">
             <h3>Find the right case from wherever you start</h3>
-            <p>Visitors can browse by audience, issue or content type. I’ll link related coverage, videos, events and attorney profiles back to the case page.</p>
+            <p>Browse by issue or resource type, with audience routes agreed in discovery. For example, reporters could start in Press and attorneys in Legal Resources, both reaching the same case pages and filings.</p>
           </section>
           <section class="row">
             <h3>See where it stands and get to the filings</h3>
@@ -207,7 +207,7 @@
             <p>Link a press release to the case and it shows on both the case page and the newsroom.</p>
           </li>
         </ol>
-        <p class="slide-note">Site search covers cases, documents and news, with basic filters where tags are consistent. Staff can change homepage features, banners and colors from approved options.</p>
+        <p class="slide-note">Visitors can search cases, documents and news. Staff can search WordPress by title and filter by content type or tag to find and edit existing entries. Elementor gives staff control over approved page layouts, banners and homepage features.</p>
       </div>
     </article>
 
@@ -216,7 +216,7 @@
         <div class="chapter-head">
           <p class="section-label">I · CONTENT &amp; USABILITY</p>
           <h2 id="migration-title">Moving the archive without losing anything</h2>
-          <p class="lede">We’ll agree what comes across and keep the links people already rely on.</p>
+          <p class="lede">I’ll bring the full archive across and keep the links people already rely on working.</p>
         </div>
         <ol class="migration-list" data-stagger>
           <li>
@@ -244,23 +244,77 @@
     </article>
 
     <article class="chapter" id="performance" aria-labelledby="performance-title" tabindex="-1">
-      <div class="slide-frame">
-        <div class="chapter-head">
-          <p class="section-label">II · III · SEARCH, AI &amp; ACCESSIBILITY</p>
-          <h2 id="performance-title">Let’s get your content found</h2>
-          <p class="lede">I’ll build the SEO and AI-discovery foundations into the site from day one.</p>
-        </div>
-        <div class="search-spread">
-          <div class="search-priorities" data-stagger>
-            <section class="row"><h3>Technical</h3><p><strong class="search-plan-label">My plan</strong> Fast pages that pass Core Web Vitals. Clean URLs, sitemap, canonical tags. Structured data for the organization, cases, news, events and video.</p></section>
-            <section class="row"><h3>Content</h3><p><strong class="search-plan-label">My plan</strong> A plain-language summary on every case. Web text alongside key filings. Consistent names for cases, courts and parties, all linked to each other.</p></section>
-            <section class="row"><h3>AI answer tools</h3><p><strong class="search-plan-label">My plan</strong> Make case names, dates and original sources easy for AI answer tools to identify and cite.</p></section>
-            <section class="row"><h3>Accessibility</h3><p><strong class="search-plan-label">My plan</strong> WCAG 2.2 AA from the first wireframe. Automated and manual screen-reader testing, alt text fixed during migration, a full audit before launch.</p></section>
+      <div class="slide-frame detail-slide">
+        <div class="search-hero">
+          <div class="chapter-head">
+            <p class="section-label">II · SEARCH &amp; AI DISCOVERY</p>
+            <h2 id="performance-title">Let’s get your content <mark>found</mark></h2>
+            <p class="lede">I’ll build the SEO and AI-discovery foundations into the site from day one.</p>
           </div>
-          <section class="report-panel">
-            <h3>What I’ll measure</h3>
-            <p>I’ll establish a baseline before launch. A support plan can cover ongoing monitoring, reporting and improvements.</p>
-            <ul><li>Page speed &amp; Core Web Vitals</li><li>Pages indexed</li><li>Search impressions &amp; clicks</li><li>Referral traffic from AI tools</li><li>Accessibility audit results</li><li>Contact, case-suggestion &amp; donate conversions</li></ul>
+          <figure class="discovery-diagram" role="img" aria-label="A CIR case page can surface as a search result or be cited in an AI answer.">
+            <div class="discovery-source" aria-hidden="true">
+              <span class="discovery-browser"><i></i><i></i><i></i></span>
+              <strong>CIR case page</strong>
+              <span class="discovery-text-lines"></span>
+            </div>
+            <div class="discovery-branch" aria-hidden="true"></div>
+            <div class="discovery-results" aria-hidden="true">
+              <div><i class="discovery-search-icon"></i><strong>Search results</strong></div>
+              <div><i class="discovery-answer-icon"></i><strong>AI answers</strong></div>
+            </div>
+          </figure>
+        </div>
+        <div class="editorial-body search-layout">
+          <div class="search-topics" data-stagger>
+            <section class="row"><h3>Technical</h3><p><strong class="search-plan-label">My plan</strong> Test speed on key templates and address issues before launch. Use clean URLs, a sitemap, canonical tags and structured data for the organization and its content.</p></section>
+            <section class="row"><h3>On-page SEO</h3><p><strong class="search-plan-label">My plan</strong> Write descriptive page titles, headings and meta descriptions for key pages. Keep case, court and party names consistent and link related pages. Add plain-language case summaries and web text for the filings we agree to prepare for launch.</p></section>
+            <section class="row"><h3>AI answer tools</h3><p><strong class="search-plan-label">My plan</strong> Make case names, dates and original sources easy for AI answer tools to identify and cite.</p></section>
+          </div>
+          <section class="search-measurement">
+            <div>
+              <h3>What I’ll measure</h3>
+              <p>Before and after launch, I’ll repeat the same mobile lab tests on key templates so you can see what changed.</p>
+            </div>
+            <ul>
+              <li>With Search Console access, I can track indexing, impressions and clicks.</li>
+              <li>With analytics in place, I can track agreed actions and identifiable AI referrals. Real-user Core Web Vitals need enough traffic to report.</li>
+            </ul>
+            <p>Rankings, traffic gains and citations in AI answers can’t be guaranteed. Ongoing reporting is available through a support plan.</p>
+          </section>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="accessibility" aria-labelledby="accessibility-title" tabindex="-1">
+      <div class="slide-frame detail-slide">
+        <div class="chapter-head">
+          <p class="section-label">III · ACCESSIBILITY</p>
+          <h2 id="accessibility-title">Accessibility from the first layout</h2>
+          <p class="lede">I’ll build and test the site against <strong>WCAG 2.2 AA</strong>, including the paths people use to find cases and open filings.</p>
+        </div>
+        <div class="editorial-body accessibility-layout">
+          <div class="accessibility-method">
+            <figure class="filing-focus" role="img" aria-label="Keyboard navigation example. The Tab key moves focus to Open filing, highlighted with a visible outline.">
+              <div class="filing-window" aria-hidden="true">
+                <div class="filing-window-header"><i></i><i></i><i></i></div>
+                <div class="filing-window-content">
+                  <strong>Case page</strong>
+                  <span class="filing-summary"></span>
+                  <span class="filing-link">Open filing</span>
+                </div>
+              </div>
+              <div class="filing-keyboard" aria-hidden="true"><kbd>Tab</kbd></div>
+            </figure>
+            <div class="accessibility-checkpoints" data-stagger>
+              <section><h3>Design</h3><p>Check contrast, text sizes, reading order and how layouts behave on phones and at higher zoom.</p></section>
+              <section><h3>Build</h3><p>Use automated checks alongside keyboard and screen-reader testing on key templates, menus, search and forms.</p></section>
+              <section><h3>Migration</h3><p>Check headings, descriptive links and image alternatives as content moves. Flag older PDFs that need document remediation.</p></section>
+            </div>
+          </div>
+          <section class="accessibility-review">
+            <h3>Review and fixes before launch</h3>
+            <p>I’ll share the audit findings and fix issues in the templates and features I build before launch. Fixes for that work are included for the first 30 days after launch.</p>
+            <p>Making older PDFs accessible is separate from moving them. I can quote document remediation once we’ve identified what needs work.</p>
           </section>
         </div>
       </div>
@@ -280,7 +334,7 @@
             <div class="case-study-copy">
               <blockquote><p>“I was especially impressed by how quickly he could turn around changes without sacrificing quality.”</p><cite>Kienna Horn · Communications Director, Empower Mississippi</cite></blockquote>
             </div>
-            <a class="button case-study-link" href="https://paor.co/projects/empower-mississippi" aria-label="Read case study for Empower Mississippi">Read the case study →</a>
+            <a class="button button-amber case-study-link" href="https://paor.co/projects/empower-mississippi" aria-label="Read the case study for Empower Mississippi">Read the case study</a>
           </section>
 
           <section class="case-study-card" id="yankee" aria-labelledby="yankee-title">
@@ -289,7 +343,7 @@
             <div class="case-study-copy">
               <blockquote><p>“In many decades, across work with many developers and designers, Paolo is by far superior to all of them.”</p><cite>Carol Platt Liebau · President, Yankee Institute</cite></blockquote>
             </div>
-            <a class="button case-study-link" href="https://paor.co/projects/yankee-institute" aria-label="Read case study for Yankee Institute">Read the case study →</a>
+            <a class="button button-amber case-study-link" href="https://paor.co/projects/yankee-institute" aria-label="Read the case study for Yankee Institute">Read the case study</a>
           </section>
         </div>
         <div class="client-line">
@@ -309,21 +363,47 @@
       <div class="slide-frame">
         <div class="chapter-head">
           <p class="section-label">6 · ROLES</p>
-          <h2 id="introduction-title">You work directly with the person building it</h2>
+          <h2 id="introduction-title">Just me, every part of the process</h2>
           <p class="lede">I’ll be your point of contact from the first conversation through launch.</p>
         </div>
         <div class="direct-spread">
           <div class="direct-copy">
-            <p class="direct-lead">I've been building websites since I was 13. For the past eight years, I've worked with think tanks across the country.</p>
+            <p class="direct-lead">I've been building websites since I was 13. For the past eight years, I've worked with think tanks across the country. I help them build better websites within their budgets so they can reach and serve more Americans.</p>
             <p>I'm an award-winning freelancer, and I work as a partner, not a vendor. CIR's success is my success, so I'm invested in the result long after launch day.</p>
             <p>I'll handle the planning, design, WordPress build, migration and testing myself. If your team wants filings easier to find on a case page, we talk it through and I make the change.</p>
             <p>Working directly with me cuts out handoffs between teams. That lets us make decisions faster and helps keep the fee down.</p>
           </div>
-          <figure class="intro-video">
-            <img src="cir_assets/paolo-intro-poster.webp" alt="Paolo Resteghini working at his laptop" width="1200" height="1500" loading="lazy">
-            <span class="intro-video-play" aria-hidden="true"></span>
-            <figcaption>Recording coming soon</figcaption>
+          <figure class="intro-profile">
+            <img class="intro-portrait" src="cir_assets/paolo-intro-portrait.webp" alt="Paolo Resteghini smiling in his workshop" width="1106" height="1256" loading="lazy">
+            <figcaption class="intro-location"><span>Location: <strong>Sarasota, Florida</strong></span></figcaption>
           </figure>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="delivery" aria-labelledby="delivery-title" tabindex="-1">
+      <div class="slide-frame detail-slide">
+        <div class="chapter-head">
+          <p class="section-label">2 · DELIVERY TIMELINE</p>
+          <h2 id="delivery-title">How we’ll get to launch</h2>
+          <p class="lede">I’d plan for 6–9 weeks from kickoff. Here’s what I’ll do and where I’ll need your team.</p>
+        </div>
+        <div class="editorial-body delivery-layout">
+          <ol class="delivery-stages" role="list" data-stagger>
+            <li><h3><span class="delivery-week">Week 1</span><span class="delivery-separator"> · </span>Discovery</h3><p>I’ll review the site and archive with you and agree the priority audiences, page types and what success looks like.</p></li>
+            <li><h3><span class="delivery-week">Weeks 2–3</span><span class="delivery-separator"> · </span>Design</h3><p>I’ll map the navigation and show how the new brand works across the homepage and key templates for your approval.</p></li>
+            <li><h3><span class="delivery-week">Weeks 3–7</span><span class="delivery-separator"> · </span>Build and migrate</h3><p>I’ll build in WordPress and Elementor, test a sample of migrated cases and filings with you, then move the full archive.</p></li>
+            <li><h3><span class="delivery-week">Weeks 6–9</span><span class="delivery-separator"> · </span>Test and launch</h3><p>I’ll check redirects, accessibility, speed and key journeys, walk staff through editing, and launch after your sign-off.</p></li>
+          </ol>
+          <section class="delivery-inputs">
+            <h3>What I’ll need from CIR</h3>
+            <ul>
+              <li>A point person for decisions and consolidated feedback.</li>
+              <li>Approved brand assets, WordPress and hosting access, and analytics access if available.</li>
+              <li>About three hours across kickoff, two reviews and handover, plus time for internal approvals.</li>
+            </ul>
+            <p>The estimate assumes the brand is ready for design and feedback comes back within two business days at each review.</p>
+          </section>
         </div>
       </div>
     </article>
@@ -334,7 +414,7 @@
           <div class="investment-heading">
             <p class="section-label">2 · 7 · TIMELINE &amp; BUDGET</p>
             <h2 id="investment-title">A fixed price for the core build</h2>
-            <p class="lede">Here’s what’s included in the redesign and launch.</p>
+            <p class="lede">The fixed fee covers the redesign, full archive migration and launch.</p>
           </div>
           <div class="launch-timeline">
             <p class="launch-duration">6–9 weeks</p>
@@ -350,39 +430,111 @@
             </div>
             <ul class="core-build-scope" role="list">
               <li>Discovery and content audit</li>
-              <li>Native Elementor build for easy staff edits</li>
-              <li>New brand applied to the homepage and [6] templates</li>
-              <li>WordPress build with case library and search</li>
+              <li>WordPress and native Elementor for easy staff edits</li>
+              <li>New brand applied to the homepage and six reusable templates</li>
+              <li>Case library, audience browsing and search filters</li>
               <li>Full archive migration with redirects</li>
-              <li>Audience browsing and basic search filters</li>
-              <li>Performance audit and speed improvements</li>
-              <li>SEO and AI-discovery foundations</li>
+              <li>Speed audit and fixes, SEO and AI discovery</li>
+              <li>Accessibility review and fixes</li>
+              <li>Staff training and 30-day aftercare</li>
             </ul>
           </section>
+          <p class="phase-recommendation">You asked what could move to Phases 2 and 3 to keep the upfront cost down. <strong>I think everything you’ve asked for is too important to defer. I’d keep it all in Phase 1.</strong></p>
           <section class="budget-option">
-            <h3>If you need a lower launch cost</h3>
-            <p>Using shared templates at launch and deferring some custom layouts could save <strong>$1,500 to $3,000 upfront</strong>. I’ll confirm the savings once we agree which layouts can wait.</p>
+            <h3>If you need a<br>lower launch cost</h3>
+            <ul class="launch-cost-choices" role="list">
+              <li>
+                <h4>Reuse more layouts</h4>
+                <p>Use shared templates at launch and add custom layouts later to save an estimated <strong>$1,500 to $3,000 upfront</strong>.</p>
+              </li>
+              <li>
+                <h4>CIR writes case summaries</h4>
+                <p>Your team supplies approved copy. I’ll structure and publish it. Savings depend on how much writing you take on.</p>
+              </li>
+            </ul>
           </section>
         </div>
         <p class="slide-note">CIR takes ownership of the website’s intellectual property on sign-off.</p>
       </div>
     </article>
 
+    <article class="chapter" id="budget-scope" aria-labelledby="budget-scope-title" tabindex="-1">
+      <div class="slide-frame detail-slide">
+        <div class="chapter-head">
+          <p class="section-label">7 · BUDGET ASSUMPTIONS</p>
+          <h2 id="budget-scope-title">What the fixed fee assumes</h2>
+          <p class="lede">We’ll confirm these details before signing so you know what the <strong>$23,500</strong> covers.</p>
+        </div>
+        <div class="editorial-body budget-details">
+          <div class="budget-inclusions" data-stagger>
+            <section><h3>Layouts and platform</h3><p>WordPress keeps the archive and editing workflow in a familiar system. The fee assumes the homepage and six reusable Elementor templates, with the exact list agreed before signing.</p></section>
+            <section><h3>Brand and content</h3><p>CIR supplies the approved brand. I’ll migrate the full archive, including existing summaries and PDFs. Before signing, we’ll agree which new or rewritten case summaries and web versions of filings I’ll draft within the fixed fee. CIR approves the copy.</p></section>
+            <section><h3>Handover and aftercare</h3><p>I’ll train staff and leave a short guide. For 30 days after launch, I’ll monitor redirects and fix broken links and accessibility issues in the templates and features I built.</p></section>
+          </div>
+          <section class="budget-exclusions">
+            <h3>Separately priced if needed</h3>
+            <ul>
+              <li>Remediating older PDFs, writing beyond the agreed launch content, and additional custom layouts or integrations.</li>
+              <li>Hosting, premium licenses and other third-party subscriptions. I’ll confirm any required costs before signing.</li>
+              <li>Optional ongoing maintenance and improvements. The next slides show the support plans and how requests are handled.</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </article>
+
     <article class="chapter" id="maintenance" aria-labelledby="maintenance-title" tabindex="-1">
       <div class="slide-frame">
         <div class="chapter-head">
-          <p class="section-label"><a href="https://paor.co/thinktanks/support">IV · 8 · ONGOING SUPPORT</a></p>
-          <h2 id="maintenance-title">This isn't reactive maintenance. It's continuous improvement.</h2>
-          <p class="lede">After launch, you can choose how much help your team needs each month.</p>
+          <p class="section-label">IV · 8 · ONGOING SUPPORT</p>
+          <h2 id="maintenance-title">One allowance, <mark>any of my skills.</mark></h2>
+          <p class="lede">Use your hours for any of the services below. You approve every estimate and only hours used are deducted.</p>
+          <p class="lede">I build sites your team can manage in-house, from changing text to updating layouts. I’ll train your team and stick with you until you’re comfortable making changes. If you ever get stuck, I can step in.</p>
         </div>
         <div class="support-plans" data-stagger>
           <section class="support-plan"><h3>Essential</h3><p class="support-price"><strong>$500</strong> /mo</p><ul><li>5 hours a month</li><li>1-month rollover</li><li>Requests, updates and fixes</li></ul></section>
-          <section class="support-plan"><h3>Website Partner</h3><p class="support-price"><strong>$1,000</strong> /mo</p><ul><li>14 hours a month</li><li>3-month rollover</li><li>Priority requests</li><li>Ongoing SEO &amp; AI discovery</li></ul></section>
+          <section class="support-plan"><h3>Website Partner</h3><p class="support-price"><strong>$1,000</strong> /mo</p><ul><li>14 hours a month</li><li>3-month rollover</li><li>Priority requests and a monthly review</li><li>Ongoing SEO &amp; AI discovery</li></ul></section>
           <section class="support-plan"><h3>Priority Partner</h3><p class="support-price"><strong>$2,250</strong> /mo</p><ul><li>30 hours a month</li><li>3-month rollover</li><li>Everything in Website Partner</li><li>Monthly call to agree priorities</li></ul></section>
+          <section class="support-plan"><h3>As-needed support</h3><p class="support-price"><strong>$100</strong> /hr</p></section>
         </div>
-        <div class="support-skills">
-          <p><strong>One allowance, any of my skills.</strong> Not just website maintenance. You approve every estimate and only hours used are deducted.</p>
-          <ul><li>Website &amp; development</li><li>AI &amp; workflow automation</li><li>Design &amp; publications</li><li>DevOps &amp; integrations</li><li>Video editing &amp; photography</li><li>Research &amp; campaign launches</li><li>SEO, speed &amp; accessibility</li><li>Measurement &amp; analytics</li></ul>
+        <section class="support-services">
+          <div class="support-services-head">
+            <h3>Services available with any plan</h3>
+            <a class="button button-amber" href="https://paor.co/thinktanks/support">View support packages <span aria-hidden="true">→</span></a>
+          </div>
+          <ul role="list">
+            <li>Website &amp; development</li>
+            <li>AI &amp; workflow automation</li>
+            <li>Design &amp; publications</li>
+            <li>DevOps &amp; integrations</li>
+            <li>Video editing &amp; photography</li>
+            <li>Research &amp; campaign launches</li>
+            <li>SEO, speed &amp; accessibility</li>
+            <li>Measurement &amp; analytics</li>
+          </ul>
+        </section>
+      </div>
+    </article>
+
+    <article class="chapter" id="hosting" aria-labelledby="hosting-title" tabindex="-1">
+      <div class="slide-frame detail-slide">
+        <div class="chapter-head">
+          <p class="section-label">IV · HOSTING &amp; HANDOVER</p>
+          <h2 id="hosting-title">Hosting, maintenance and access</h2>
+          <p class="lede">I’d start by checking whether your current hosting has what the new site needs.</p>
+        </div>
+        <div class="editorial-body hosting-layout">
+          <section class="hosting-plan"><h3>Hosting and backups</h3><p>I’d recommend <a href="https://wpengine.com/plans/">WP Engine</a> for staging and daily backups. Its single-site Essential plan starts at <strong>$35/month billed monthly</strong>. I’ll confirm the plan and cost after checking your traffic and storage needs. CIR pays WP Engine directly.</p></section>
+          <section><h3>Updates, security and uptime</h3><p>I can handle WordPress and plugin updates, check backups before updates, review admin access and set up uptime alerts. We’ll agree which tasks the host handles and which I cover under your plan.</p></section>
+          <section><h3>Ownership and access</h3><p>CIR keeps its domain, hosting, content, accounts and data. I’ll use a separate login and confirm your team has admin access to WordPress, analytics and Search Console at handover. Website IP transfers on sign-off.</p></section>
+          <section class="hosting-requests">
+            <h3>Requests and costs</h3>
+            <p>Send requests by email or through the client dashboard. I’d propose acknowledging outages the same business day and routine requests within two business days. We’ll agree coverage hours and after-hours escalation before support starts.</p>
+            <ul>
+              <li>Reviews and agreed work draw from your monthly hours. I’ll estimate requests in advance and deduct only time used.</li>
+              <li>If a request exceeds the allowance, I’ll propose using rollover, staging the work or a separate quote. Hosting and licenses are separate costs.</li>
+            </ul>
+          </section>
         </div>
       </div>
     </article>
@@ -433,8 +585,8 @@
           <dt>Mobile Lighthouse performance</dt>
           <dd>
             <strong class="results-gain">+31 points</strong>
-            <div class="results-bar-row"><span>Before</span><strong>54/100</strong><span class="results-track" aria-hidden="true"><i style="--ratio: 0.540"></i></span></div>
-            <div class="results-bar-row"><span>After</span><strong>85/100</strong><span class="results-track" aria-hidden="true"><i class="results-after-bar" style="--ratio: 0.850"></i></span></div>
+            <div class="results-bar-row" data-score-band="needs-improvement"><span>Before</span><strong>54/100</strong><span class="results-track" aria-hidden="true"><i style="--ratio: 0.540"></i></span></div>
+            <div class="results-bar-row" data-score-band="needs-improvement"><span>After</span><strong>85/100</strong><span class="results-track" aria-hidden="true"><i class="results-after-bar" style="--ratio: 0.850"></i></span></div>
           </dd>
         </div>
       </dl>
@@ -448,8 +600,8 @@
           <tr><th scope="row">File requests</th><td>98</td><td>36</td><td>62 fewer</td></tr>
           <tr><th scope="row">Scripts running on arrival</th><td>71</td><td>3</td><td>68 fewer</td></tr>
           <tr><th scope="row">Third-party hosts contacted</th><td>19</td><td>0</td><td>19 fewer</td></tr>
-          <tr><th scope="row">Lighthouse accessibility score</th><td>90</td><td>100</td><td>+10 pts</td></tr>
-          <tr><th scope="row">Lighthouse best practices score</th><td>77</td><td>96</td><td>+19 pts</td></tr>
+          <tr><th scope="row">Lighthouse accessibility score</th><td data-score-band="good">90</td><td data-score-band="good">100</td><td>+10 pts</td></tr>
+          <tr><th scope="row">Lighthouse best practices score</th><td data-score-band="needs-improvement">77</td><td data-score-band="good">96</td><td>+19 pts</td></tr>
         </tbody>
       </table>
       <p class="results-method">Mobile lab comparison of the old and rebuilt homepages, using the same test setup on August 23, 2026.</p>
@@ -484,8 +636,8 @@
           <dt>Mobile Lighthouse performance</dt>
           <dd>
             <strong class="results-gain">+27 points</strong>
-            <div class="results-bar-row"><span>Before</span><strong>66/100</strong><span class="results-track" aria-hidden="true"><i style="--ratio: 0.660"></i></span></div>
-            <div class="results-bar-row"><span>After</span><strong>93/100</strong><span class="results-track" aria-hidden="true"><i class="results-after-bar" style="--ratio: 0.930"></i></span></div>
+            <div class="results-bar-row" data-score-band="needs-improvement"><span>Before</span><strong>66/100</strong><span class="results-track" aria-hidden="true"><i style="--ratio: 0.660"></i></span></div>
+            <div class="results-bar-row" data-score-band="good"><span>After</span><strong>93/100</strong><span class="results-track" aria-hidden="true"><i class="results-after-bar" style="--ratio: 0.930"></i></span></div>
           </dd>
         </div>
       </dl>
@@ -503,10 +655,10 @@
         <caption>Lighthouse scores across the site</caption>
         <thead><tr><th scope="col">Metric</th><th scope="col">Before</th><th scope="col">After</th><th scope="col">Change</th></tr></thead>
         <tbody>
-          <tr><th scope="row">News · Mobile</th><td>43</td><td>92</td><td>+49 pts</td></tr>
-          <tr><th scope="row">Research · Mobile</th><td>46</td><td>91</td><td>+45 pts</td></tr>
-          <tr><th scope="row">Education · Mobile</th><td>47</td><td>94</td><td>+47 pts</td></tr>
-          <tr><th scope="row">Homepage · Desktop</th><td>89</td><td>100</td><td>+11 pts</td></tr>
+          <tr><th scope="row">News · Mobile</th><td data-score-band="poor">43</td><td data-score-band="good">92</td><td>+49 pts</td></tr>
+          <tr><th scope="row">Research · Mobile</th><td data-score-band="poor">46</td><td data-score-band="good">91</td><td>+45 pts</td></tr>
+          <tr><th scope="row">Education · Mobile</th><td data-score-band="poor">47</td><td data-score-band="good">94</td><td>+47 pts</td></tr>
+          <tr><th scope="row">Homepage · Desktop</th><td data-score-band="needs-improvement">89</td><td data-score-band="good">100</td><td>+11 pts</td></tr>
         </tbody>
       </table>
 
@@ -526,7 +678,7 @@
 
   <nav class="slide-dock" aria-label="Proposal pages">
     <a class="button step-previous" aria-label="Previous page" hidden>Back</a>
-    <div class="slide-location" hidden><strong>Cover</strong><span>1 / 12</span></div>
+    <div class="slide-location" hidden><strong>Cover</strong><span>1 / 16</span></div>
     <ol class="slide-progress">
       <li><a href="#overview" aria-label="Cover" title="Cover"></a></li>
       <li><a href="#understanding" aria-label="Your priorities" title="Your priorities"></a></li>
@@ -534,11 +686,15 @@
       <li><a href="#scope" aria-label="Finding and following cases" title="Finding and following cases"></a></li>
       <li><a href="#publishing" aria-label="Publishing" title="Publishing"></a></li>
       <li><a href="#migration" aria-label="Archive migration" title="Archive migration"></a></li>
-      <li><a href="#performance" aria-label="Search and accessibility" title="Search and accessibility"></a></li>
+      <li><a href="#performance" aria-label="Search and AI discovery" title="Search and AI discovery"></a></li>
+      <li><a href="#accessibility" aria-label="Accessibility" title="Accessibility"></a></li>
       <li><a href="#previous-work" aria-label="Recent success" title="Recent success"></a></li>
       <li><a href="#introduction" aria-label="Who you’ll work with" title="Who you’ll work with"></a></li>
+      <li><a href="#delivery" aria-label="Delivery timeline" title="Delivery timeline"></a></li>
       <li><a href="#investment" aria-label="Timeline and budget" title="Timeline and budget"></a></li>
+      <li><a href="#budget-scope" aria-label="Budget assumptions" title="Budget assumptions"></a></li>
       <li><a href="#maintenance" aria-label="Ongoing support" title="Ongoing support"></a></li>
+      <li><a href="#hosting" aria-label="Hosting and handover" title="Hosting and handover"></a></li>
       <li><a href="#support" aria-label="Thank you" title="Thank you"></a></li>
     </ol>
     <a class="button step-next" aria-label="Next page" hidden>Next</a>
