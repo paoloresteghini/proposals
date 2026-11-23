@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#f3f0e9">
+  <title>Center for Individual Rights · Website Redesign Proposal · Paolo R</title>
+  <script>
+    try {
+      if (localStorage.getItem('cir-proposal-theme') === 'dark') {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="cir_assets/styles.css?v=59">
+  <script src="cir_assets/proposal.js?v=12" defer></script>
+  <script src="cir_assets/theme.js?v=3" defer></script>
+</head>
+<body class="cir">
+  <a class="skip-link" href="#main">Skip to proposal</a>
+  <header class="masthead">
+    <a class="wordmark" href="#overview" aria-label="Paolo R, proposal cover"><img src="cir_assets/paor-logo.png" alt="" width="30" height="30"></a>
+    <span class="masthead-date">Draft for review · November 2026</span>
+    <div class="toolbar" aria-label="Proposal options" role="group">
+      <button class="theme-toggle" type="button" aria-pressed="false" hidden>Dark theme</button>
+      <button class="motion-toggle" type="button" aria-pressed="true" hidden>Motion on</button>
+      <button class="print-button" type="button" onclick="window.print()">Print / Save PDF</button>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="chapter cover" id="overview" aria-labelledby="title" tabindex="-1">
+      <div class="slide-frame">
+        <div class="opening">
+          <div class="opening-copy">
+            <img class="cover-logo" src="cir_assets/paor-logo.png" alt="" width="116" height="117">
+            <h1 id="title">Building CIR’s next website together</h1>
+            <p class="lede">Prepared for the Center for Individual Rights<br>by Paolo Resteghini</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="understanding" aria-labelledby="understanding-title" tabindex="-1">
+      <div class="slide-frame">
+        <div class="chapter-head">
+          <p class="section-label">1 · UNDERSTANDING</p>
+          <h2 id="understanding-title">Your priorities</h2>
+          <p class="lede">Here are the six priorities I took from your RFP.</p>
+        </div>
+        <div class="brief-grid" data-stagger>
+          <section class="row">
+            <div class="brief-art art-layout" aria-hidden="true"><i></i><i></i><i></i></div>
+            <h3>Look like CIR today</h3>
+            <p><strong class="brief-label">Request</strong> Replace the "old website" impression with something that feels current in look and in use.</p>
+            <p class="brief-plan"><strong class="brief-label">My plan</strong> Redesign the homepage and key pages so they feel current and work well on phones.</p>
+          </section>
+          <section class="row">
+            <div class="brief-art art-palette" aria-hidden="true"><i></i><i></i><i></i></div>
+            <h3>Launch the new brand</h3>
+            <p><strong class="brief-label">Request</strong> Give the new identity a proper home, with a site that can carry it from day one.</p>
+            <p class="brief-plan"><strong class="brief-label">My plan</strong> Turn your new brand into reusable layouts your team can publish with.</p>
+          </section>
+          <section class="row">
+            <div class="brief-art art-routes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <h3>Make the work findable</h3>
+            <p><strong class="brief-label">Request</strong> Cases, news and resources organized so each visitor gets to what they need quickly.</p>
+            <p class="brief-plan"><strong class="brief-label">My plan</strong> Build clearer routes to cases, filings and related coverage.</p>
+          </section>
+          <section class="row">
+            <div class="brief-art art-staff" aria-hidden="true"><i></i><i></i><i></i></div>
+            <h3>Easy for staff to run</h3>
+            <p><strong class="brief-label">Request</strong> Publishing, tagging and small visual updates without calling a developer.</p>
+            <p class="brief-plan"><strong class="brief-label">My plan</strong> Give staff structured WordPress fields for publishing, tagging and routine updates.</p>
+          </section>
+          <section class="row">
+            <div class="brief-art art-query" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <h3>Visible to search and AI</h3>
+            <p><strong class="brief-label">Request</strong> Content structured so Google and AI answer tools describe CIR's work accurately.</p>
+            <p class="brief-plan"><strong class="brief-label">My plan</strong> Pair plain-language case summaries with links to original filings.</p>
+          </section>
+          <section class="row">
+            <div class="brief-art art-budget" aria-hidden="true"><i></i><i></i><i></i></div>
+            <h3>Built to last on a tight budget</h3>
+            <p><strong class="brief-label">Request</strong> A strong core now, with clear options to add later as budget allows.</p>
+            <p class="brief-plan"><strong class="brief-label">My plan</strong> Reuse layouts where pages have the same needs to keep the build efficient.</p>
+          </section>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="findings" aria-labelledby="findings-title" tabindex="-1">
+      <div class="slide-frame">
+        <div class="chapter-head">
+          <p class="section-label">1 · UNDERSTANDING</p>
+          <h2 id="findings-title">What we can learn from today’s website</h2>
+          <p class="lede">Visual design usually gets the most attention in a redesign. Performance deserves just as much. Even a beautiful site can hold you back if it’s slow to load or your work is hard to find in search and AI answers.</p>
+        </div>
+        <div class="findings-spread">
+          <section class="benchmark" aria-label="Mobile Lighthouse benchmark">
+            <div class="baseline-numbers">
+              <div><strong class="baseline-score">67/100<i class="baseline-warning" aria-hidden="true"></i></strong><span>Median mobile Lighthouse performance</span></div>
+              <div><strong class="baseline-weight">10.4 MB<i class="baseline-warning" aria-hidden="true"></i></strong><span>Median homepage download on a first visit</span></div>
+              <div><strong class="baseline-weight">4.35 MB<i class="baseline-warning" aria-hidden="true"></i></strong><span>From two carousel images alone</span></div>
+            </div>
+            <p class="benchmark-method small">Three mobile Lighthouse 13.5 tests, November 20, 2026.</p>
+            <div class="results-cards">
+              <a class="results-card" href="https://paor.co/projects/empower-mississippi" data-results="empower-results" aria-label="See redesign results for Empower Mississippi">
+                <span class="results-logo"><img src="cir_assets/empower-results-logo.webp" alt="" width="400" height="187" loading="lazy"></span>
+                <span class="results-card-action">See redesign results</span>
+              </a>
+              <a class="results-card" href="https://paor.co/projects/yankee-institute" data-results="yankee-results" aria-label="See redesign results for Yankee Institute">
+                <span class="results-logo"><img src="cir_assets/yankee-results-logo.webp" alt="" width="340" height="240" loading="lazy"></span>
+                <span class="results-card-action">See redesign results</span>
+              </a>
+            </div>
+          </section>
+          <ul class="finding-list" data-stagger>
+            <li class="row"><h3>The site undersells the docket.</h3><p>Only three recent cases on the homepage.</p><p class="finding-impact"><strong>Impact</strong> Visitors see only a small slice of CIR’s casework.</p></li>
+            <li class="row"><h3>Labels drift.</h3><p>"Issues &amp; Cases" in the header, "Cases" in the footer, Careers in two menus.</p><p class="finding-impact"><strong>Impact</strong> Visitors have to guess where to look.</p></li>
+            <li class="row"><h3>Accessibility gaps.</h3><p>Empty alt text, image-only banners, a duplicated search control.</p><p class="finding-impact"><strong>Impact</strong> Screen readers, search engines and AI tools can miss key context.</p></li>
+            <li class="row"><h3>The substance sits in PDFs.</h3><p>The hardest content for search engines and AI tools to read.</p><p class="finding-impact"><strong>Impact</strong> Readers may have to open a PDF just to find an answer.</p></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="scope" aria-labelledby="scope-title" tabindex="-1">
+      <div class="slide-frame">
+        <div class="chapter-head">
+          <p class="section-label">I · CONTENT &amp; USABILITY</p>
+          <h2 id="scope-title">Make every case easier to find and follow</h2>
+          <p class="lede">I’ll give readers a clear route from an issue or news story to the case and its filings.</p>
+        </div>
+        <figure class="case-map" aria-label="Visitors can reach a case from related issues, news and press, video, people or events, and find the original filings on the case page.">
+          <svg class="case-wires" viewBox="0 0 900 360" preserveAspectRatio="none" aria-hidden="true">
+            <g class="wire-base">
+              <path d="M 144 66 C 270 66 248 150 392 165" pathLength="100"/>
+              <path d="M 122 180 C 230 180 280 180 392 180" pathLength="100"/>
+              <path d="M 158 294 C 285 294 253 220 392 195" pathLength="100"/>
+              <path d="M 756 66 C 630 66 652 150 508 165" pathLength="100"/>
+              <path d="M 778 180 C 670 180 620 180 508 180" pathLength="100"/>
+              <path d="M 742 294 C 615 294 647 220 508 195" pathLength="100"/>
+            </g>
+            <g class="wire-pulse">
+              <path d="M 144 66 C 270 66 248 150 392 165" pathLength="100"/>
+              <path d="M 122 180 C 230 180 280 180 392 180" pathLength="100"/>
+              <path d="M 158 294 C 285 294 253 220 392 195" pathLength="100"/>
+              <path d="M 756 66 C 630 66 652 150 508 165" pathLength="100"/>
+              <path d="M 778 180 C 670 180 620 180 508 180" pathLength="100"/>
+              <path d="M 742 294 C 615 294 647 220 508 195" pathLength="100"/>
+            </g>
+          </svg>
+          <div class="case-map-grid" aria-hidden="true">
+            <div class="case-hub"><strong>Case</strong></div>
+            <div class="case-node node-filings">Filings &amp; docs</div>
+            <div class="case-node node-issues">Issue</div>
+            <div class="case-node node-video">Video</div>
+            <div class="case-node node-news">News &amp; press</div>
+            <div class="case-node node-people">People</div>
+            <div class="case-node node-events">Events</div>
+          </div>
+        </figure>
+        <div class="case-map-notes">
+          <section class="row">
+            <h3>Find the right case from wherever you start</h3>
+            <p>Visitors can browse by audience, issue or content type. I’ll link related coverage, videos, events and attorney profiles back to the case page.</p>
+          </section>
+          <section class="row">
+            <h3>See where it stands and get to the filings</h3>
+            <p>I’ll put the summary, status, court and parties up front. A timeline will show what was filed and when, with links to the original documents and the outcome when there is one.</p>
+          </section>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="publishing" aria-labelledby="publishing-title" tabindex="-1">
+      <div class="slide-frame">
+        <div class="chapter-head">
+          <p class="section-label">I · CONTENT &amp; USABILITY</p>
+          <h2 id="publishing-title">Built for the people who'll run it</h2>
+          <p class="lede">I’ll build the editing tools around the work your team does every week.</p>
+        </div>
+        <ol class="publishing-flow" data-stagger>
+          <li>
+            <span class="step-trace" aria-hidden="true"></span>
+            <span class="flow-step">1</span>
+            <h3>Add a case</h3>
+            <p>Fill in structured fields, not a blank page, so every case looks consistent.</p>
+          </li>
+          <li>
+            <span class="step-trace" aria-hidden="true"></span>
+            <span class="flow-step">2</span>
+            <h3>Tag it</h3>
+            <p>Issue, status and court are picked from lists, so tags never drift.</p>
+          </li>
+          <li>
+            <span class="step-trace" aria-hidden="true"></span>
+            <span class="flow-step">3</span>
+            <h3>Attach filings</h3>
+            <p>Upload the PDF, add a one-line summary. It appears on the case timeline automatically.</p>
+          </li>
+          <li>
+            <span class="step-trace" aria-hidden="true"></span>
+            <span class="flow-step">4</span>
+            <h3>Publish news</h3>
+            <p>Link a press release to the case and it shows on both the case page and the newsroom.</p>
+          </li>
+        </ol>
+        <p class="slide-note">Site search covers cases, documents and news, with basic filters where tags are consistent. Staff can change homepage features, banners and colors from approved options.</p>
+      </div>
+    </article>
+
+    <article class="chapter" id="migration" aria-labelledby="migration-title" tabindex="-1">
+      <div class="slide-frame">
+        <div class="chapter-head">
+          <p class="section-label">I · CONTENT &amp; USABILITY</p>
+          <h2 id="migration-title">Moving the archive without losing anything</h2>
+          <p class="lede">We’ll agree what comes across and keep the links people already rely on.</p>
+        </div>
+        <ol class="migration-list" data-stagger>
+          <li>
+            <span class="step-trace" aria-hidden="true"></span>
+            <div class="migration-copy"><h3>Inventory.</h3><p>Crawl every existing URL, including PDFs, and review available traffic and inbound-link data.</p></div>
+          </li>
+          <li>
+            <span class="step-trace" aria-hidden="true"></span>
+            <div class="migration-copy"><h3>Decide together.</h3><p>We’ll agree how to organize the full archive on the new site before I move it.</p></div>
+          </li>
+          <li>
+            <span class="step-trace" aria-hidden="true"></span>
+            <div class="migration-copy"><h3>Migrate and retag.</h3><p>Bulk import with AI-assisted tagging, reviewed by a human. I used this approach on ~900 posts for Empower Mississippi.</p></div>
+          </li>
+          <li>
+            <span class="step-trace" aria-hidden="true"></span>
+            <div class="migration-copy"><h3>Keep old links working.</h3><p>I’ll map 301 redirects for URLs that change, so links from courts, press and allies keep working.</p></div>
+          </li>
+          <li>
+            <span class="step-trace" aria-hidden="true"></span>
+            <div class="migration-copy"><h3>Watch after launch.</h3><p>Search Console and 404 monitoring for 30 days, with fixes included.</p></div>
+          </li>
+        </ol>
+      </div>
+    </article>
+
+    <article class="chapter" id="performance" aria-labelledby="performance-title" tabindex="-1">
+      <div class="slide-frame">
+        <div class="chapter-head">
+          <p class="section-label">II · III · SEARCH, AI &amp; ACCESSIBILITY</p>
+          <h2 id="performance-title">Let’s get your content found</h2>
+          <p class="lede">I’ll build the SEO and AI-discovery foundations into the site from day one.</p>
+        </div>
+        <div class="search-spread">
+          <div class="search-priorities" data-stagger>
+            <section class="row"><h3>Technical</h3><p><strong class="search-plan-label">My plan</strong> Fast pages that pass Core Web Vitals. Clean URLs, sitemap, canonical tags. Structured data for the organization, cases, news, events and video.</p></section>
+            <section class="row"><h3>Content</h3><p><strong class="search-plan-label">My plan</strong> A plain-language summary on every case. Web text alongside key filings. Consistent names for cases, courts and parties, all linked to each other.</p></section>
+            <section class="row"><h3>AI answer tools</h3><p><strong class="search-plan-label">My plan</strong> Make case names, dates and original sources easy for AI answer tools to identify and cite.</p></section>
+            <section class="row"><h3>Accessibility</h3><p><strong class="search-plan-label">My plan</strong> WCAG 2.2 AA from the first wireframe. Automated and manual screen-reader testing, alt text fixed during migration, a full audit before launch.</p></section>
+          </div>
+          <section class="report-panel">
+            <h3>What I’ll measure</h3>
+            <p>I’ll establish a baseline before launch. A support plan can cover ongoing monitoring, reporting and improvements.</p>
+            <ul><li>Page speed &amp; Core Web Vitals</li><li>Pages indexed</li><li>Search impressions &amp; clicks</li><li>Referral traffic from AI tools</li><li>Accessibility audit results</li><li>Contact, case-suggestion &amp; donate conversions</li></ul>
+          </section>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="previous-work" aria-labelledby="previous-work-title" tabindex="-1">
+      <div class="slide-frame">
+        <div class="chapter-head">
+          <p class="section-label">3 · 4 · EXPERIENCE</p>
+          <h2 id="previous-work-title">Recent success</h2>
+          <p class="lede">Two recent redesigns for policy organizations and what their teams had to say.</p>
+        </div>
+        <div class="project-reel" data-stagger>
+          <section class="case-study-card" id="empower" aria-labelledby="empower-title">
+            <h3 class="case-study-heading" id="empower-title">Empower Mississippi</h3>
+            <img class="case-study-image" src="cir_assets/empower-case-card.webp" alt="The redesigned Empower Mississippi website open on a laptop" width="640" height="400" loading="lazy">
+            <div class="case-study-copy">
+              <blockquote><p>“I was especially impressed by how quickly he could turn around changes without sacrificing quality.”</p><cite>Kienna Horn · Communications Director, Empower Mississippi</cite></blockquote>
+            </div>
+            <a class="button case-study-link" href="https://paor.co/projects/empower-mississippi" aria-label="Read case study for Empower Mississippi">Read the case study →</a>
+          </section>
+
+          <section class="case-study-card" id="yankee" aria-labelledby="yankee-title">
+            <h3 class="case-study-heading" id="yankee-title">Yankee Institute</h3>
+            <img class="case-study-image" src="cir_assets/yankee-case-card.webp" alt="The redesigned Yankee Institute homepage over a Hartford skyline" width="640" height="401" loading="lazy">
+            <div class="case-study-copy">
+              <blockquote><p>“In many decades, across work with many developers and designers, Paolo is by far superior to all of them.”</p><cite>Carol Platt Liebau · President, Yankee Institute</cite></blockquote>
+            </div>
+            <a class="button case-study-link" href="https://paor.co/projects/yankee-institute" aria-label="Read case study for Yankee Institute">Read the case study →</a>
+          </section>
+        </div>
+        <div class="client-line">
+          <ul class="client-logos" aria-label="Additional clients">
+            <li><img class="light-mark" src="cir_assets/client-logos/gco.webp" alt="Georgia Center for Opportunity" loading="lazy"></li>
+            <li><img class="square-mark" src="cir_assets/client-logos/parents.webp" alt="Parents First Initiative" loading="lazy"></li>
+            <li class="client-anonymous">A national teachers association</li>
+            <li><img src="cir_assets/client-logos/alliance.webp" alt="Alliance for Opportunity" loading="lazy"></li>
+            <li><img src="cir_assets/client-logos/experiment.webp" alt="Center of the American Experiment" loading="lazy"></li>
+            <li><img class="light-mark" src="cir_assets/client-logos/policy.webp" alt="The Policy Circle" loading="lazy"></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="introduction" aria-labelledby="introduction-title" tabindex="-1">
+      <div class="slide-frame">
+        <div class="chapter-head">
+          <p class="section-label">6 · ROLES</p>
+          <h2 id="introduction-title">You work directly with the person building it</h2>
+          <p class="lede">I’ll be your point of contact from the first conversation through launch.</p>
+        </div>
+        <div class="direct-spread">
+          <div class="direct-copy">
+            <p class="direct-lead">I've been building websites since I was 13. For the past eight years, I've worked with think tanks across the country.</p>
+            <p>I'm an award-winning freelancer, and I work as a partner, not a vendor. CIR's success is my success, so I'm invested in the result long after launch day.</p>
+            <p>I'll handle the planning, design, WordPress build, migration and testing myself. If your team wants filings easier to find on a case page, we talk it through and I make the change.</p>
+            <p>Working directly with me cuts out handoffs between teams. That lets us make decisions faster and helps keep the fee down.</p>
+          </div>
+          <figure class="intro-video">
+            <img src="cir_assets/paolo-intro-poster.webp" alt="Paolo Resteghini working at his laptop" width="1200" height="1500" loading="lazy">
+            <span class="intro-video-play" aria-hidden="true"></span>
+            <figcaption>Recording coming soon</figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="investment" aria-labelledby="investment-title" tabindex="-1">
+      <div class="slide-frame">
+        <div class="chapter-head">
+          <div class="investment-heading">
+            <p class="section-label">2 · 7 · TIMELINE &amp; BUDGET</p>
+            <h2 id="investment-title">A fixed price for the core build</h2>
+            <p class="lede">Here’s what’s included in the redesign and launch.</p>
+          </div>
+          <div class="launch-timeline">
+            <p class="launch-duration">6–9 weeks</p>
+            <p>From kickoff to launch.</p>
+          </div>
+        </div>
+        <div class="proposal-budget">
+          <section class="fee-panel">
+            <div class="core-build-price">
+              <h3>Website redesign and launch</h3>
+              <p class="price">$23,500</p>
+              <p class="payment-milestones">25% on signing and 75% on launch.</p>
+            </div>
+            <ul class="core-build-scope" role="list">
+              <li>Discovery and content audit</li>
+              <li>Native Elementor build for easy staff edits</li>
+              <li>New brand applied to the homepage and [6] templates</li>
+              <li>WordPress build with case library and search</li>
+              <li>Full archive migration with redirects</li>
+              <li>Audience browsing and basic search filters</li>
+              <li>Performance audit and speed improvements</li>
+              <li>SEO and AI-discovery foundations</li>
+            </ul>
+          </section>
+          <section class="budget-option">
+            <h3>If you need a lower launch cost</h3>
+            <p>Using shared templates at launch and deferring some custom layouts could save <strong>$1,500 to $3,000 upfront</strong>. I’ll confirm the savings once we agree which layouts can wait.</p>
+          </section>
+        </div>
+        <p class="slide-note">CIR takes ownership of the website’s intellectual property on sign-off.</p>
+      </div>
+    </article>
+
+    <article class="chapter" id="maintenance" aria-labelledby="maintenance-title" tabindex="-1">
+      <div class="slide-frame">
+        <div class="chapter-head">
+          <p class="section-label"><a href="https://paor.co/thinktanks/support">IV · 8 · ONGOING SUPPORT</a></p>
+          <h2 id="maintenance-title">This isn't reactive maintenance. It's continuous improvement.</h2>
+          <p class="lede">After launch, you can choose how much help your team needs each month.</p>
+        </div>
+        <div class="support-plans" data-stagger>
+          <section class="support-plan"><h3>Essential</h3><p class="support-price"><strong>$500</strong> /mo</p><ul><li>5 hours a month</li><li>1-month rollover</li><li>Requests, updates and fixes</li></ul></section>
+          <section class="support-plan"><h3>Website Partner</h3><p class="support-price"><strong>$1,000</strong> /mo</p><ul><li>14 hours a month</li><li>3-month rollover</li><li>Priority requests</li><li>Ongoing SEO &amp; AI discovery</li></ul></section>
+          <section class="support-plan"><h3>Priority Partner</h3><p class="support-price"><strong>$2,250</strong> /mo</p><ul><li>30 hours a month</li><li>3-month rollover</li><li>Everything in Website Partner</li><li>Monthly call to agree priorities</li></ul></section>
+        </div>
+        <div class="support-skills">
+          <p><strong>One allowance, any of my skills.</strong> Not just website maintenance. You approve every estimate and only hours used are deducted.</p>
+          <ul><li>Website &amp; development</li><li>AI &amp; workflow automation</li><li>Design &amp; publications</li><li>DevOps &amp; integrations</li><li>Video editing &amp; photography</li><li>Research &amp; campaign launches</li><li>SEO, speed &amp; accessibility</li><li>Measurement &amp; analytics</li></ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter cover" id="support" aria-labelledby="support-title" tabindex="-1">
+      <div class="slide-frame">
+        <div class="opening">
+          <div class="opening-copy thank-you-copy">
+            <img class="cover-logo" src="cir_assets/paor-logo.png" alt="" width="116" height="117">
+            <h2 id="support-title">Thank you.</h2>
+            <p class="lede">I appreciate the opportunity to share how I’d build CIR’s next website.</p>
+            <div class="thank-you-note">
+              <p class="thank-you-lead">Let me leave you with this...</p>
+              <p>If you asked my clients what it’s like to work with me, I think they’d tell you I am proactive, get work to them early, and look for ways to make the end result better than they expected. That is the care I would bring to CIR.</p>
+            </div>
+            <img class="thank-you-signature" src="cir_assets/paolo-signature.svg" alt="Paolo Resteghini" width="400" height="132">
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </main>
+
+  <dialog class="results-dialog" id="empower-results" aria-labelledby="empower-results-title" closedby="any">
+    <header class="results-dialog-head">
+      <h2 id="empower-results-title">Empower Mississippi redesign results</h2>
+      <form method="dialog"><button type="submit" class="button" autofocus>Close</button></form>
+    </header>
+    <div class="results-content" tabindex="0" role="region" aria-label="Before and after results">
+      <dl class="results-metrics">
+        <div class="results-metric">
+          <dt>Time until the homepage was usable</dt>
+          <dd>
+            <strong class="results-gain">84% less time</strong>
+            <div class="results-bar-row"><span>Before</span><strong>24.9 s</strong><span class="results-track" aria-hidden="true"><i style="--ratio: 1.000"></i></span></div>
+            <div class="results-bar-row"><span>After</span><strong>4.0 s</strong><span class="results-track" aria-hidden="true"><i class="results-after-bar" style="--ratio: 0.161"></i></span></div>
+          </dd>
+        </div>
+        <div class="results-metric">
+          <dt>Homepage download</dt>
+          <dd>
+            <strong class="results-gain">75% smaller</strong>
+            <div class="results-bar-row"><span>Before</span><strong>6.07 MB</strong><span class="results-track" aria-hidden="true"><i style="--ratio: 1.000"></i></span></div>
+            <div class="results-bar-row"><span>After</span><strong>1.50 MB</strong><span class="results-track" aria-hidden="true"><i class="results-after-bar" style="--ratio: 0.247"></i></span></div>
+          </dd>
+        </div>
+        <div class="results-metric">
+          <dt>Mobile Lighthouse performance</dt>
+          <dd>
+            <strong class="results-gain">+31 points</strong>
+            <div class="results-bar-row"><span>Before</span><strong>54/100</strong><span class="results-track" aria-hidden="true"><i style="--ratio: 0.540"></i></span></div>
+            <div class="results-bar-row"><span>After</span><strong>85/100</strong><span class="results-track" aria-hidden="true"><i class="results-after-bar" style="--ratio: 0.850"></i></span></div>
+          </dd>
+        </div>
+      </dl>
+
+      <table class="results-detail">
+        <caption>More homepage results</caption>
+        <thead><tr><th scope="col">Metric</th><th scope="col">Before</th><th scope="col">After</th><th scope="col">Change</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Time until text first appeared</th><td>5.1 s</td><td>1.8 s</td><td>65% less</td></tr>
+          <tr><th scope="row">Phone processing time</th><td>1.7 s</td><td>0.3 s</td><td>82% less</td></tr>
+          <tr><th scope="row">File requests</th><td>98</td><td>36</td><td>62 fewer</td></tr>
+          <tr><th scope="row">Scripts running on arrival</th><td>71</td><td>3</td><td>68 fewer</td></tr>
+          <tr><th scope="row">Third-party hosts contacted</th><td>19</td><td>0</td><td>19 fewer</td></tr>
+          <tr><th scope="row">Lighthouse accessibility score</th><td>90</td><td>100</td><td>+10 pts</td></tr>
+          <tr><th scope="row">Lighthouse best practices score</th><td>77</td><td>96</td><td>+19 pts</td></tr>
+        </tbody>
+      </table>
+      <p class="results-method">Mobile lab comparison of the old and rebuilt homepages, using the same test setup on August 23, 2026.</p>
+    </div>
+    <footer class="results-dialog-footer"><a href="https://paor.co/projects/empower-mississippi">Read the full Empower Mississippi case study</a></footer>
+  </dialog>
+
+  <dialog class="results-dialog" id="yankee-results" aria-labelledby="yankee-results-title" closedby="any">
+    <header class="results-dialog-head">
+      <h2 id="yankee-results-title">Yankee Institute redesign results</h2>
+      <form method="dialog"><button type="submit" class="button" autofocus>Close</button></form>
+    </header>
+    <div class="results-content" tabindex="0" role="region" aria-label="Before and after results">
+      <dl class="results-metrics">
+        <div class="results-metric">
+          <dt>Homepage main content on mobile</dt>
+          <dd>
+            <strong class="results-gain">73% less time</strong>
+            <div class="results-bar-row"><span>Before</span><strong>10.86 s</strong><span class="results-track" aria-hidden="true"><i style="--ratio: 1.000"></i></span></div>
+            <div class="results-bar-row"><span>After</span><strong>2.98 s</strong><span class="results-track" aria-hidden="true"><i class="results-after-bar" style="--ratio: 0.274"></i></span></div>
+          </dd>
+        </div>
+        <div class="results-metric">
+          <dt>Homepage download</dt>
+          <dd>
+            <strong class="results-gain">82% smaller</strong>
+            <div class="results-bar-row"><span>Before</span><strong>2.65 MB</strong><span class="results-track" aria-hidden="true"><i style="--ratio: 1.000"></i></span></div>
+            <div class="results-bar-row"><span>After</span><strong>489 KB</strong><span class="results-track" aria-hidden="true"><i class="results-after-bar" style="--ratio: 0.184"></i></span></div>
+          </dd>
+        </div>
+        <div class="results-metric">
+          <dt>Mobile Lighthouse performance</dt>
+          <dd>
+            <strong class="results-gain">+27 points</strong>
+            <div class="results-bar-row"><span>Before</span><strong>66/100</strong><span class="results-track" aria-hidden="true"><i style="--ratio: 0.660"></i></span></div>
+            <div class="results-bar-row"><span>After</span><strong>93/100</strong><span class="results-track" aria-hidden="true"><i class="results-after-bar" style="--ratio: 0.930"></i></span></div>
+          </dd>
+        </div>
+      </dl>
+
+      <table class="results-detail">
+        <caption>Loading beyond the homepage</caption>
+        <thead><tr><th scope="col">Metric</th><th scope="col">Before</th><th scope="col">After</th><th scope="col">Change</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">News main content on mobile</th><td>10.50 s</td><td>3.10 s</td><td>70% less</td></tr>
+          <tr><th scope="row">News download</th><td>2.65 MB</td><td>533 KB</td><td>80% smaller</td></tr>
+        </tbody>
+      </table>
+
+      <table class="results-detail">
+        <caption>Lighthouse scores across the site</caption>
+        <thead><tr><th scope="col">Metric</th><th scope="col">Before</th><th scope="col">After</th><th scope="col">Change</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">News · Mobile</th><td>43</td><td>92</td><td>+49 pts</td></tr>
+          <tr><th scope="row">Research · Mobile</th><td>46</td><td>91</td><td>+45 pts</td></tr>
+          <tr><th scope="row">Education · Mobile</th><td>47</td><td>94</td><td>+47 pts</td></tr>
+          <tr><th scope="row">Homepage · Desktop</th><td>89</td><td>100</td><td>+11 pts</td></tr>
+        </tbody>
+      </table>
+
+      <table class="results-detail">
+        <caption>Median server response time</caption>
+        <thead><tr><th scope="col">Metric</th><th scope="col">Before</th><th scope="col">After</th><th scope="col">Change</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Homepage</th><td>1.525 s</td><td>0.883 s</td><td>42% less</td></tr>
+          <tr><th scope="row">Research</th><td>1.442 s</td><td>0.887 s</td><td>39% less</td></tr>
+          <tr><th scope="row">Education</th><td>1.348 s</td><td>0.757 s</td><td>44% less</td></tr>
+        </tbody>
+      </table>
+      <p class="results-method">Staging lab results reported October 15, 2026. Main content timing is Largest Contentful Paint (LCP). Final scores are repeated-test medians.</p>
+    </div>
+    <footer class="results-dialog-footer"><a href="https://paor.co/projects/yankee-institute">Read the full Yankee Institute case study</a></footer>
+  </dialog>
+
+  <nav class="slide-dock" aria-label="Proposal pages">
+    <a class="button step-previous" aria-label="Previous page" hidden>Back</a>
+    <div class="slide-location" hidden><strong>Cover</strong><span>1 / 12</span></div>
+    <ol class="slide-progress">
+      <li><a href="#overview" aria-label="Cover" title="Cover"></a></li>
+      <li><a href="#understanding" aria-label="Your priorities" title="Your priorities"></a></li>
+      <li><a href="#findings" aria-label="Current site" title="Current site"></a></li>
+      <li><a href="#scope" aria-label="Finding and following cases" title="Finding and following cases"></a></li>
+      <li><a href="#publishing" aria-label="Publishing" title="Publishing"></a></li>
+      <li><a href="#migration" aria-label="Archive migration" title="Archive migration"></a></li>
+      <li><a href="#performance" aria-label="Search and accessibility" title="Search and accessibility"></a></li>
+      <li><a href="#previous-work" aria-label="Recent success" title="Recent success"></a></li>
+      <li><a href="#introduction" aria-label="Who you’ll work with" title="Who you’ll work with"></a></li>
+      <li><a href="#investment" aria-label="Timeline and budget" title="Timeline and budget"></a></li>
+      <li><a href="#maintenance" aria-label="Ongoing support" title="Ongoing support"></a></li>
+      <li><a href="#support" aria-label="Thank you" title="Thank you"></a></li>
+    </ol>
+    <a class="button step-next" aria-label="Next page" hidden>Next</a>
+  </nav>
+</body>
+</html>
